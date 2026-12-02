@@ -10,7 +10,8 @@ from packaging.requirements import Requirement
 from packaging.specifiers import SpecifierSet
 
 ROOT = Path(__file__).resolve().parents[2]
-DEPENDABOT_UV = "0.12.18"
+# Dependabot's updater moved from uv 0.12.18 to 0.13.x in late October 2026.
+DEPENDABOT_UV = "0.13.7"
 
 
 def _pyproject() -> dict[str, object]:
